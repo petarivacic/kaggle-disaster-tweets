@@ -1,0 +1,6 @@
+.venv/
+.env
+data/
+examples/
+embeddings/
+.DS_Store
